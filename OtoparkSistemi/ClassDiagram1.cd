@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="OtoparkSistemi.Arac" Collapsed="true">
+    <Position X="14.75" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EAACAAAAAAIAAAAAAAAgAgCBAQAAIACgQAAAAAIAAAA=</HashCode>
+      <FileName>Arac.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OtoparkSistemi.DolulukLogger" Collapsed="true">
+    <Position X="20.75" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAACAAAAAA=</HashCode>
+      <FileName>DolulukLogger.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OtoparkSistemi.GelirLogger" Collapsed="true">
+    <Position X="22.5" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAEAAA=</HashCode>
+      <FileName>GelirLogger.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OtoparkSistemi.IdUretici" Collapsed="true">
+    <Position X="24.25" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAQAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAA=</HashCode>
+      <FileName>IdUretici.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OtoparkSistemi.Minibüs" Collapsed="true">
+    <Position X="11.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAEAAAAAAAAAAAAIAAAAAAAAACAAAA=</HashCode>
+      <FileName>Minibüs.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OtoparkSistemi.Motosiklet" Collapsed="true">
+    <Position X="13.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAEAAAAAAAAAAAAIAAAgAAAAAAAAAA=</HashCode>
+      <FileName>Motosiklet.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OtoparkSistemi.Otomobil" Collapsed="true">
+    <Position X="18.25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAEAAAAABAAAAAAIAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Otomobil.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OtoparkSistemi.Otopark" Collapsed="true">
+    <Position X="22.5" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAQACAAAAACAAAAAAAAA=</HashCode>
+      <FileName>Otopark.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OtoparkSistemi.Program" Collapsed="true">
+    <Position X="24.25" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAgA=</HashCode>
+      <FileName>Program.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OtoparkSistemi.Rezervasyon" Collapsed="true">
+    <Position X="16" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Rezervasyon.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OtoparkSistemi.RezervasyonManager" Collapsed="true">
+    <Position X="20.75" Y="3.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAQASAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>RezervasyonManager.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Logger" Collapsed="true">
+    <Position X="20.75" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAIAAAgAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Logger.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
