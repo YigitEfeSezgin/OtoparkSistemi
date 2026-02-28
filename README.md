@@ -1,4 +1,4 @@
-# 🚗 Otopark Yönetim Sistemi (C# Console App)
+#  Otopark Yönetim Sistemi (C#)
 
 Bu proje, C# programlama dili kullanılarak geliştirilmiş, temel seviyede araç giriş-çıkış takibi ve otopark doluluk kontrolü yapan bir konsol uygulamasıdır.
 
@@ -14,7 +14,7 @@ Bu uygulama, bir otoparkın operasyonlarını dijital ortamda yönetmek için ta
 
 ## 🛠️ Kullanılan Teknolojiler
 * **Dil:** C#
-* **Platform:** .NET 8.0 
+* **Platform:** .NET 6.0 Console Application
 * **IDE:** Visual Studio / VS Code
 
 ## 🚀 Kurulum ve Çalıştırma
